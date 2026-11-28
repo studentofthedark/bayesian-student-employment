@@ -1,4 +1,4 @@
-# Student employment in Finland, 2019–2024
+# Student employment patterns in Finland, 2019–2024
 
 Bayesian Data Analysis course project examining employment by education level, sex, year and region using four binomial and beta-binomial regression models.
 
