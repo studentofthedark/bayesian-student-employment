@@ -31,4 +31,4 @@ The binomial models have problematic Pareto-k diagnostics. Model 4 uses a manual
 
 ## AI assistance
 
-ChatGPT was used to support model development, coding and debugging, statistical discussion, interpretation, literature identification, report review and refinement, and repository cleanup. The author is responsible for the analysis and final submission.
+ChatGPT (OpenAI) was used to support model development, coding and debugging, statistical discussion, interpretation, literature identification, report review and refinement, and repository cleanup. The author is responsible for the analysis and final submission.
